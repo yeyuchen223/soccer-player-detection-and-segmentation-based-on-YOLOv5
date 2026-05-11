@@ -1,0 +1,10 @@
+
+train: F:\Fish\biaozhu\images
+val: F:\Fish\biaozhu\images
+test: F:\Fish\biaozhu\images
+
+# number of classes
+nc: 1
+
+# class names
+names: ['USB-plug']
